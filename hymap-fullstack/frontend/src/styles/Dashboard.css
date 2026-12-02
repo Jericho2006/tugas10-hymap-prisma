@@ -1,0 +1,90 @@
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #333333;
+}
+
+.header-custom {
+  background-color: #366c82;
+  height: 60px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.sidebar-custom {
+  width: 240px;
+  background-color: #2b5768;
+  flex-shrink: 0;
+}
+
+.avatar-bg {
+  background-color: #e5a79a;
+  width: 100px;
+  height: 100px;
+}
+
+.nav-link-custom {
+  color: #e0e0e0;
+  font-size: 13.5px;
+  text-decoration: none;
+  transition: color 0.2s, font-weight 0.2s;
+}
+
+.nav-link-custom:hover {
+  color: #ffffff;
+  font-weight: bold;
+}
+
+.dashboard-box {
+  background-color: #dcdcdc;
+  border-radius: 16px;
+}
+
+.box-short {
+  height: 160px;
+}
+
+.box-tall {
+  height: 340px;
+}
+
+footer {
+  background-color: #dcdcdc;
+  color: #333333;
+  font-size: 11px;
+  border-top: 1px solid #ccc;
+}
+
+.sidebar-custom {
+  width: 240px;
+  background-color: #2b5768;
+  flex-shrink: 0;
+  transition: all 0.3s ease-in-out;
+  margin-left: 0;
+}
+
+.sidebar-hidden {
+  margin-left: -240px;
+}
+
+@media (max-width: 768px) {
+  .sidebar-custom {
+    position: fixed;
+    height: calc(100vh - 60px);
+    z-index: 1050;
+    margin-left: 0 !important; 
+    transform: translateX(0);
+  }
+  
+  .sidebar-hidden {
+    transform: translateX(-100%);
+  }
+
+  .sidebar-overlay {
+    position: fixed;
+    top: 60px;
+    left: 0;
+    width: 100vw;
+    height: calc(100vh - 60px);
+    background-color: rgba(0, 0, 0, 0.5);
+    z-index: 1040;
+  }
+}
